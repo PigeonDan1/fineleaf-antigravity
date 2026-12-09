@@ -1,5 +1,7 @@
 # Fineleaf Antigravity Plugin
 
+> **Upstream Integration**: This integration is being contributed directly to upstream Fineleaf under `integrations/antigravity/` + `docs/integrations/antigravity.md` in [whk-sjtu/fineleaf#28](https://github.com/whk-sjtu/fineleaf/pull/28).
+
 Native **Antigravity Sidecar UI** integration for [Fineleaf](https://github.com/whk-sjtu/fineleaf) — embed Fineleaf's 4-pane synchronized LaTeX and PDF review workspace directly inside Antigravity's right-hand auxiliary pane, with zero port forwarding and a shared local CLI sync bridge.
 
 ## Why This Plugin Exists
