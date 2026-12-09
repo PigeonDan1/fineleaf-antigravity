@@ -1,0 +1,17 @@
+# Local configuration & runtime artifacts (never commit user paths or secrets)
+config.local.json
+*.local.json
+.env
+.env.*
+*.db
+*.db-shm
+*.db-wal
+
+# Bundler dependencies & build outputs
+node_modules/
+sidecars/fineleaf/dist/
+package-lock.json
+
+# OS & editor junk
+.DS_Store
+*.log
